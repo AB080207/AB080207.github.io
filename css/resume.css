@@ -184,3 +184,27 @@ a {
 a:hover, a:focus, a:active {
   color: #824027;
 }
+
+#projectsSubmenu {
+  width: 100%;
+}
+
+#projectsSubmenu .nav-link {
+  color: rgba(255, 255, 255, 0.7) !important;
+  font-size: 0.8rem !important;
+  font-weight: 600 !important;
+  padding: 0.35rem 0 !important;
+  text-transform: uppercase;
+}
+
+#projectsSubmenu .nav-link:hover {
+  color: #ffffff !important;
+}
+
+/* On desktop, indent the sub-items slightly to the right */
+@media (min-width: 992px) {
+  #projectsSubmenu .nav-link {
+    padding-left: 1.5rem !important;
+    text-align: left;
+  }
+}
