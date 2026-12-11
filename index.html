@@ -46,9 +46,31 @@
         <li class="nav-item">
           <a class="nav-link js-scroll-trigger" href="#education">Education</a>
         </li>
+<!-- Projects Inline Dropdown -->
         <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#portfolio">Portfolio</a>
+          <!-- The main button that expands the menu -->
+          <a class="nav-link dropdown-toggle" data-toggle="collapse" href="#projectsSubmenu" role="button" aria-expanded="false" aria-controls="projectsSubmenu">
+            Projects
+          </a>
+          <!-- The actual sub-links that slide down vertically -->
+          <div class="collapse" id="projectsSubmenu">
+            <ul class="nav flex-column" style="list-style: none; padding-left: 20px; margin-top: 5px;">
+              <li class="nav-item">
+                <a class="nav-link js-scroll-trigger" href="#mock-paper" style="font-size: 0.85rem; padding: 5px 0; opacity: 0.8;">Research Papers</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link js-scroll-trigger" href="#pad-lab" style="font-size: 0.85rem; padding: 5px 0; opacity: 0.8;">PAD Lab</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link js-scroll-trigger" href="#conpam-lab" style="font-size: 0.85rem; padding: 5px 0; opacity: 0.8;">CONPAM Lab</a>
+              </li>
+            </ul>
+          </div>
+
         </li>
+        <!-- <li class="nav-item">
+          <a class="nav-link js-scroll-trigger" href="#portfolio">Portfolio</a>
+        </li> -->
       </ul>
     </div>
   </div>
@@ -93,9 +115,12 @@
         <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5 experience">
           <div class="resume-content">
             <h3 class="mb-0">Camp Counselor (Program Leader)</h3>
-            <div class="subheading mb-3"><a target="_blank" href="https://www.danville.ca.gov/197/Recreation-Arts-Community-Services">Parks and Recreation, Danville - </a></div>
+            <div class="subheading mb-3"><a target="_blank" href="https://www.danville.ca.gov/197/Recreation-Arts-Community-Services">Parks and Recreation, Danville</a></div>
             <p>
-              • Supervised and led activities where children could socialize and stay active throughout their summers<br>
+              <ul style="list-style-type: disc;">
+                <li>Planned, supervised and led daily recreational activities for children, fostering a safe, inclusive, and engaging camp environment.</li>
+                <br>
+                <li>Communicated with parents, staff, and program leadership to address participant needs, resolve concerns, and maintain a positive camp experience. </li>
             </p>
           </div>
           <div class="resume-date text-md-right">
@@ -105,10 +130,29 @@
 
         <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5 experience">
           <div class="resume-content">
+            <h3 class="mb-0">Undergraduate Research Assistant</h3>
+            <div class="subheading mb-3"><a target="_blank" href="https://padlab.ucr.edu/">Perception, Action, and Development Lab</a></div>
+            <p>
+              <ul style="list-style-type: disc;">
+              <li>Accepted into the Perception, Action, and Development Lab at University of California, Riverside where we test and learn about how motor behavior impacts how people learn about objects and their environment. </li>
+              <li>Also recently accepted into the <a href="https://memory.ucr.edu/">CONPAM Lab</a> where we study how memory is impacted by perception
+            </ul>
+            </p>
+          </div>
+          <div class="resume-date text-md-right">
+            <span class="text-primary">December 2026 - Present</span>
+          </div>
+        </div>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5 experience">
+          <div class="resume-content">
             <h3 class="mb-0">Peer Tutor</h3>
             <div class="subheading mb-3"><a target="_blank" href="https://mvhs.srvusd.net/">Monte Vista High School</a></div>
             <p>
-              • Facilitated an environment where students could flourish academically through collaboration and strong mentorship. <br>
+              <ul style="list-style-type: disc;">
+              <li>
+              Provided individualized academic support and peer mentorship, fostering a collaborative learning environment.</li><br>
+            </ul>
             </p>
           </div>
           <div class="resume-date text-md-right">
@@ -122,12 +166,15 @@
             <h3 class="mb-0">Volunteer</h3>
             <div class="subheading mb-3"><a target="_blank" href="https://www.discoveryctr.net/">Discovery Counseling Center</a></div>
             <p>
-            • Assisted in various roles to help with a fundraising events.
-
+              <ul style="list-style-type: disc;">
+                <li>
+              Collaborated with fellow volunteer coordinators to execute a large-scale fundraising event attended by over 800 individuals, supporting access to affordable mental health counseling services within the community.
+            </li>
+          </ul>
           </p>
           </div>
           <div class="resume-date text-md-right">
-            <span class="text-primary">November 2023</span>
+            <span class="text-primary">November 2023 - November 2025</span>
           </div>
         </div>
 
@@ -137,17 +184,36 @@
 
     </section>
 
-    <hr class="m-0">
+      <hr class="m-0">
 
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="education">
-      <div class="w-100">
+          <hr class="m-0">
+
+    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="education">
+        <!-- High School Entry -->
+      <div class="my-auto">
         <h2 class="mb-5">Education</h2>
 
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5 education">
-          <div class="resume-content">
-            <h3 class="mb-0">UC Riverside</h3>
-            <div class="subheading mb-3">Psychology, B.A.</div>
-            <div>Undergraduate Bachelors Degree</div>
+          <div class="resume-item d-flex flex-column flex-md-row">
+          <div class="resume-content mr-auto">
+            <h3 class="mb-0">Monte Vista High School</h3>
+            <div class="subheading mb">Class of 2025</div>
+            <div>High School Diploma</div>
+
+          </div>
+          <div class="resume-date text-md-right">
+            <span class="text-primary">August 2021 - June 2025</span>
+          </div>
+        </div>
+<br>
+<br>
+<br>
+        <!-- College Entry -->
+        <div class="resume-item d-flex flex-column flex-md-row mb-5">
+          <div class="resume-content mr-auto">
+            <h3 class="mb-0">University of California, Riverside</h3>
+            <div class="subheading mb-3">Riverside, CA</div>
+
+            <div>B.A. in Psychology</div>
           </div>
           <div class="resume-date text-md-right">
             <span class="text-primary">September 2025 - Present</span>
@@ -156,19 +222,83 @@
       </div>
     </section>
 
-    <hr class="m-0">
+<hr class="m-0">
 
-    <section class="resume-section p-1 p-lg-5 d-flex align-items-center" id="portfolio">
-      <div class="w-100">
-        <h2 class="mb-5">Portfolio</h1>
-        <center>
-            <img src="img/image1.jpg" width="500px">
-            <img src="img/image2.jpg" width="500px"><br>
-            <img src="img/image3.jpg" width="500px">
-            <img src="img/image4.jpg" width="500px"><br>
-        </center>
-      </div>
-    </section>
+      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="mock-paper">
+        <div class="my-auto">
+          <h2 class="mb-5">Research Projects</h2>
+
+          <!-- Individual Project Entry -->
+          <div class="resume-item d-flex flex-column flex-md-row mb-5">
+            <div class="resume-content mr-auto">
+              <h3 class="mb-0">Mock Research Paper</h3>
+              <div class="subheading mb-2">University of California, Riverside</div>
+          <p>
+            <strong>Supervised Screen Usage and Its Effects on the Empathy of Adolescents</strong><br><br>
+            Co-authored a mock research proposal investigating how parental monitoring influences socio-emotional development in high school students. Utilizing a convenience sample of 150 student-parent pairs, the study hypothesized that greater parental involvement during screen exposure would positively correlate with higher empathy metrics. 
+          </p>
+          <p>
+            Data was modeled using a linear regression analysis, which revealed a statistically significant positive association, F(1, 148) = 7.64, p = 0.006, explaining approximately 4.9% of the variance in observed behavioral empathy scores (R² = 0.049). The project evaluated construct validity via double-blind observational metrics while critically examining limitations such as social desirability and selection bias.
+          </p>
+          <p class="text-muted" style="font-size: 0.85rem; font-style: italic;">
+            *This project was developed as a mock research study for Psych 12 under Professor Dimsdale-Zucker, focusing on experimental methodologies and statistical modeling.
+          </p>
+            </div>
+            <div class="resume-date text-md-right">
+              <span class="text-primary">Fall 2026</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <hr class="m-0">
+
+      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="pad-lab">
+        <div class="my-auto">
+          <h2 class="mb-5">Perception, Action, and Development Lab</h2>
+
+          <!-- Lab Position Placeholder -->
+          <div class="resume-item d-flex flex-column flex-md-row mb-5">
+            <div class="resume-content mr-auto">
+              <h3 class="mb-0">Undergraduate Research Assistant</h3>
+              <div class="subheading mb-3">University of California, Riverside</div>
+              <p class="text-muted" style="letter-spacing: 0.1rem; font-weight: 700; text-transform: uppercase;">
+                [ Upcoming ]
+              </p>
+              <p>Anticipated involvement starting Winter Quarter. The lab focuses on testing and exploring how motor behavior impacts how individuals learn about physical objects and their surrounding environments.</p>
+            </div>
+            <div class="resume-date text-md-right">
+              <span class="text-primary">Winter 2027</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <hr class="m-0">
+
+      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="conpam-lab">
+        <div class="my-auto">
+          <h2 class="mb-5">CONPAM Lab</h2>
+
+          <!-- Lab Position Placeholder -->
+          <div class="resume-item d-flex flex-column flex-md-row mb-5">
+            <div class="resume-content mr-auto">
+              <h3 class="mb-0">Undergraduate Research Assistant</h3>
+              <div class="subheading mb-3">University of California, Riverside</div>
+              <p class="text-muted" style="letter-spacing: 0.1rem; font-weight: 700; text-transform: uppercase;">
+                [ Upcoming ]
+              </p>
+              <p>Anticipated involvement starting Winter Quarter. The lab focuses on investigating how human memory functions and how it is actively impacted by perception.</p>
+            </div>
+            <div class="resume-date text-md-right">
+              <span class="text-primary">Winter 2027</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
 
     <hr class="m-0">
     <center>&copy; <script type="text/javascript">
